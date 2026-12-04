@@ -8,7 +8,8 @@ date: 2024-01-01
 location: "Berkeley, California"
 ---
 __Evaluations__:
-- [Andrew Chen (DATA 198 GRP 002 Directed Group Studies for Advanced Undergraduates _(EVAL FOR GSI)_) - Spring 2024](https://drive.google.com/file/d/1HZRBCnXWkdtpH1GmHUsqkRziDpYxRvmB/view?usp=sharing)
+- [Andrew Chen (DATA 198 GRP 002 Directed Group Studies for Advanced Undergraduates _(EVAL FOR GSI)_) - Spring 2024](https://drive.google.com/file/d/1NBz42sKThasnrKDjxVMG_KGAOi-CsA6s/view?usp=sharing)
+  - Overall Effectiveness Rating (out of 7): Mean: 6.38, Median: 7.00
 
 __Responsibilities__:
 - Led two weekly workshops, dedicated office hours, and individual advising for 60+ Data Scholars from historically underrepresented and nontraditional backgrounds in STEM, fostering a supportive community within the 1,200+ DATA C8: Foundations of Data Science course while reinforcing Scholars’ understanding of course concepts
