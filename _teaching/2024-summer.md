@@ -8,7 +8,10 @@ date: 2024-06-01
 location: "Berkeley, California"
 ---
 __Evaluations__:
-- [Andrew Chen (DATA C8 LEC 001 Foundations of Data Science _(EVAL FOR GSI)_) - Summer 2024 Individual Report](https://drive.google.com/file/d/1RTeIZZJuNBGIPjv_OhFOLBj3h_Km23dV/view?usp=sharing)
+- [Andrew Chen (DATA C8 LEC 001 Foundations of Data Science _(EVAL FOR GSI)_) - Summer 2024 Individual Report](https://drive.google.com/file/d/1l2Z23TMs2r99Cejq4LF0CuOp-lncaEyR/view?usp=sharing)
+  - Overall Effectiveness Rating (out of 7):
+    - Mean: 5.90
+    - Median: 6.00
 
 __Responsibilities__:
 - Led a staff of 5 Leads, 7 Undergraduate Student Instructors, and 11 Tutors through all aspects of the course
